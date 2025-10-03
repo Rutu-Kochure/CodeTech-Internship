@@ -1,4 +1,4 @@
-# CodTech Internship Tasks
+# CodTech Internship AI Tasks
 
 This repository contains my internship tasks for **CodTech**.  
 All four tasks are implemented in a single Google Colab notebook for easy execution.  
@@ -28,8 +28,6 @@ All four tasks are implemented in a single Google Colab notebook for easy execut
 ## 📂 Files
 - `CodTech_Internship_Tasks.ipynb` → Main notebook with all tasks.  
 - `README.md` → Project instructions.  
-- `sample_audio.wav` (optional) → Example audio for Task 2.  
 
----
 
 ✨ Author: *Rutuja Kochure*  
